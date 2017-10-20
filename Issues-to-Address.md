@@ -6,4 +6,4 @@ The following are the next steps that need to be taken.
 * Associate the spectra with their target number
 * Fix the mistakes in the scripts to work with the functions in the `specfunctions.py` file, and then replace the functions written directly into the scripts with the ones from the `specfunctions.py` file
 * Improve documentation in the `specfunctions.py` file
-* Find reason for the 
+* Reflex bounds on the spectra aren't always correct; is it a code problem or an issue with Reflex?
