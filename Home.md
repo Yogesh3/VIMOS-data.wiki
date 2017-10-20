@@ -11,8 +11,8 @@ The "core" text files (manually created) are as follows:
 
 
 ## Python Scripts
-* Script name: `specfunctions.py`
-Scripts that use it: `2derror`, `spectraplots.py`
+* Script name: `specfunctions.py`  
+Scripts that use it: `2derror`, `spectraplots.py`  
 Description: This file is simply an attempt to consolidate all of the user created functions into one file that can be accessed and used in the various scripts. However, only the above stated scripts actually use it. The other scripts use the functions written directly into them. This is largely due to a mistake that occurred when importing the data into a NumPy array. Instead of simply saying `np.array(some_data)`, I said `np.array([some_data])`. By encapsulating the data into a list and then converting that into a NumPy array, the data was given an extra dimension of size 1, throwing off the code in `specfunctions`. The functions in the specific scripts account for this mistake, and are thus used insead. See *Issues_to_Address* tab in the wiki.
 
 The following scrips are to be run in the order given.
@@ -26,4 +26,4 @@ Description: This script cuts out the 1D spectra from the block and saves them i
 Script name: `2derror.py`  
 Input files: `2dblocklist.txt` and `tablelist.txt`  
 Output files (sample):   
-Description: 
+Description:
