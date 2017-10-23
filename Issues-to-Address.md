@@ -1,6 +1,6 @@
 The following are the next steps that need to be taken.
 
-* Use Reflex to flux calibrate the remaining quadrants
+* Use Reflex to flux calibrate the remaining quadrants (see *Flux Calibration* section)
 * Change all the code to calculate the error after binning the error spectra (perhaps consolidating all of the scripts into one big code?)
 * Change binning to include the correct step size
 * Associate the spectra with their target number
